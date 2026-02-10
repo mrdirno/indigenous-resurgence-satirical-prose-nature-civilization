@@ -1,0 +1,160 @@
+{
+  "book_id": "indigenous_resurgence_satirical_prose_nature_civilization",
+  "title": "The Grumpy Uncle's Tea",
+  "tagline": "When a surveyor's stake pierces a grave, an old man tells a very old, very rude story, and the land decides to listen.",
+  "target_words": 70000,
+  "actual_words": 67307,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Administrative Indifference vs. Animate Land",
+    "Satirical Revenge Through Ecological Uncanny",
+    "Grief as a Catalyst for Resurgent Power",
+    "The Bureaucracy of Colonialism vs. The Protocol of Kinship"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Wrong Paper",
+      "words": 2800
+    },
+    {
+      "ch": 2,
+      "title": "A Living Museum",
+      "words": 2750
+    },
+    {
+      "ch": 3,
+      "title": "Sleeping Butterfly",
+      "words": 2600
+    },
+    {
+      "ch": 4,
+      "title": "The Claim",
+      "words": 2700
+    },
+    {
+      "ch": 5,
+      "title": "Protocol of Slugs",
+      "words": 2900
+    },
+    {
+      "ch": 6,
+      "title": "The Manager's Spreadsheet",
+      "words": 3100
+    },
+    {
+      "ch": 7,
+      "title": "Root Conversations",
+      "words": 2650
+    },
+    {
+      "ch": 8,
+      "title": "Vista Point",
+      "words": 2850
+    },
+    {
+      "ch": 9,
+      "title": "Composting Toilets & Complaints",
+      "words": 3200
+    },
+    {
+      "ch": 10,
+      "title": "The Grub Report",
+      "words": 2750
+    },
+    {
+      "ch": 11,
+      "title": "Heritage Trail Detour",
+      "words": 3100
+    },
+    {
+      "ch": 12,
+      "title": "The Arguing Water Spirits",
+      "words": 2600
+    },
+    {
+      "ch": 13,
+      "title": "Corporate Shaman",
+      "words": 3400
+    },
+    {
+      "ch": 14,
+      "title": "Counter-Clockwise",
+      "words": 2550
+    },
+    {
+      "ch": 15,
+      "title": "Fog as Wool, Fog as Will",
+      "words": 2900
+    },
+    {
+      "ch": 16,
+      "title": "The Bidding War",
+      "words": 3300
+    },
+    {
+      "ch": 17,
+      "title": "Sap and Subclauses",
+      "words": 2800
+    },
+    {
+      "ch": 18,
+      "title": "The Crane's Complaint",
+      "words": 2950
+    },
+    {
+      "ch": 19,
+      "title": "Parking Lot Divination",
+      "words": 3100
+    },
+    {
+      "ch": 20,
+      "title": "A Very Rude Story",
+      "words": 2700
+    },
+    {
+      "ch": 21,
+      "title": "The Tea is Served",
+      "words": 3500
+    },
+    {
+      "ch": 22,
+      "title": "Instructions for a Place",
+      "words": 2650
+    },
+    {
+      "ch": 23,
+      "title": "Recreational Aftermath",
+      "words": 2850
+    },
+    {
+      "ch": 24,
+      "title": "The Travelling Song",
+      "words": 3000
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a mundane corporate asset (a printer, a coffee machine, a server) becomes 'kin' and begins following Indigenous protocol, baffling IT.",
+      "Create the internal memo from the Cartwright Development manager trying to rationally explain the escalating 'biological anomalies' to his superiors.",
+      "Draft a chapter from the perspective of the 'grumpy uncle' spirit—what does it want, and what does it find so irritating about the current situation?",
+      "Imagine a dialogue between Wawatay and a young, tech-savvy relative who wants to fight the development with drones and social media instead of stories and paste."
+    ],
+    "technical": [
+      "Build a 'Land Protocol' simulator where player choices (bureaucratic vs. relational) trigger different ecological and narrative consequences.",
+      "Create a data visualization that maps the novel's conflict: one layer shows survey lines and property grids, another shows kinship networks and story-paths through the same terrain."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Thomas King (for satirical deconstruction of colonial narratives)",
+      "Robin Wall Kimmerer (for animistic worldview and botanical precision)",
+      "Kurt Vonnegut (for tragicomic structure and humane absurdity)",
+      "Eden Robinson (for unflinching blend of the everyday and the supernatural)"
+    ]
+  },
+  "cover_prompt": "A gnarled, weathered hand, veins like roots, presses a surveyor's wooden stake into dark, churned earth that subtly resembles a sleeping face, [Detailed Scene & Context: the stake pierces a grave mound from which fine, glowing mycelial threads and thorny brambles begin to weave around the wood and the hand, the background is a contested edge-land between a clearcut forest with stumps and a dense, ancient, breathing woodland, fog lingers], [Artistic Style & Medium: in the atmospheric and symbolically dense style of James Jean and Zdzisław Beksiński, combining magical realism with eerie biological detail, mixed media of oil painting and ink drawing with textured impasto], [Composition & Camera: book cover framing, a centered and intimate macro view that feels both like a portrait of the hand and a vast landscape, a dramatic low-angle looking up at the looming trees and down at the intricate soil], [Lighting & Color Palette: dramatic chiaroscuro lighting with a single shaft of cold, indifferent moonlight cutting through the fog, contrasting with the warm, bioluminescent glow from the fungal threads and roots, palette of deep forest greens, umbers, bone white, and spectral blues], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
